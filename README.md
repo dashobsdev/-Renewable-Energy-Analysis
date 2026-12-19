@@ -2,7 +2,7 @@
 
 ## Business Problem
 
-The carbon intensity of electricity changes throughout the day as the generation mix varies. Businesses with flexible electricity demand can use grid carbon intensity forecasts to identify lower-emission operating periods while maintaining the same electricity consumption.
+Electricity consumption at different times of the day can result in significantly different carbon emissions. Businesses with flexible electricity demand need to identify when electricity consumption has the lowest environmental impact.
 
 ## Research Questions
 
